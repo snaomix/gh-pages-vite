@@ -39,7 +39,7 @@
     "@html-eslint/eslint-plugin": "^0.69.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "prettier": "^3.10.1",
     "sass": "^1.108.2",
     "sass-embedded": "^1.108.2",
